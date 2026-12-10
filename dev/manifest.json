@@ -1,0 +1,13 @@
+{
+  "version": "265de73",
+  "n0110": {
+    "bootloader": "n0110/bootloader/bootloader.bin",
+    "slotA": "n0110/slots/epsilon.onboarding.A.bin",
+    "slotB": "n0110/slots/epsilon.onboarding.B.bin"
+  },
+  "n0115": {
+    "bootloader": "n0115/bootloader/bootloader.bin",
+    "slotA": "n0115/slots/epsilon.onboarding.A.bin",
+    "slotB": "n0115/slots/epsilon.onboarding.B.bin"
+  }
+}
