@@ -1,5 +1,8 @@
 {
-  "version": "265de73",
+  "version": "bb0ec37",
+  "n0100": {
+    "internal": "n0100/firmware/epsilon.onboarding.en.internal.bin"
+  },
   "n0110": {
     "bootloader": "n0110/bootloader/bootloader.bin",
     "slotA": "n0110/slots/epsilon.onboarding.A.bin",
