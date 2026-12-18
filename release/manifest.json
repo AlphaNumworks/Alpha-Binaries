@@ -1,0 +1,386 @@
+{
+  "version": "fb01969",
+  "n0100": {
+    "internal": "n0100/firmware/epsilon.onboarding.en.internal.bin",
+    "languages": {
+      "en": "n0100/firmware/epsilon.onboarding.en.internal.bin",
+      "fr": "n0100/firmware/epsilon.onboarding.fr.internal.bin",
+      "nl": "n0100/firmware/epsilon.onboarding.nl.internal.bin",
+      "pt": "n0100/firmware/epsilon.onboarding.pt.internal.bin",
+      "it": "n0100/firmware/epsilon.onboarding.it.internal.bin",
+      "de": "n0100/firmware/epsilon.onboarding.de.internal.bin",
+      "es": "n0100/firmware/epsilon.onboarding.es.internal.bin",
+      "hu": "n0100/firmware/epsilon.onboarding.hu.internal.bin"
+    }
+  },
+  "n0110": {
+    "bootloader": "n0110/bootloader/bootloader.bin",
+    "slotA": "n0110/slots/epsilon.onboarding.A.bin",
+    "slotB": "n0110/slots/epsilon.onboarding.B.bin"
+  },
+  "n0115": {
+    "bootloader": "n0115/bootloader/bootloader.bin",
+    "slotA": "n0115/slots/epsilon.onboarding.A.bin",
+    "slotB": "n0115/slots/epsilon.onboarding.B.bin"
+  },
+  "themes": {
+    "mu_light": {
+      "n0100": {
+        "internal": "themes/mu_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/mu_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/mu_light/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/mu_light/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/mu_light/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/mu_light/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/mu_light/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/mu_light/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/mu_light/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/mu_light/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/mu_light/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/mu_light/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/mu_light/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "epsilon_light": {
+      "n0100": {
+        "internal": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/epsilon_light/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/epsilon_light/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/epsilon_light/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/epsilon_light/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/epsilon_light/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "epsilon_dark": {
+      "n0100": {
+        "internal": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/epsilon_dark/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/epsilon_dark/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/epsilon_dark/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/epsilon_dark/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/epsilon_dark/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_light": {
+      "n0100": {
+        "internal": "themes/omega_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/omega_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/omega_light/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/omega_light/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/omega_light/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/omega_light/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/omega_light/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/omega_light/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/omega_light/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_light/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_light/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_light/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_light/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_dark": {
+      "n0100": {
+        "internal": "themes/omega_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/omega_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/omega_dark/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/omega_dark/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/omega_dark/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/omega_dark/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/omega_dark/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/omega_dark/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/omega_dark/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_dark/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_dark/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_dark/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_dark/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "upsilon_light": {
+      "n0100": {
+        "internal": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/upsilon_light/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/upsilon_light/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/upsilon_light/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/upsilon_light/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/upsilon_light/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "upsilon_dark": {
+      "n0100": {
+        "internal": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/upsilon_dark/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/upsilon_dark/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/upsilon_dark/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/upsilon_dark/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/upsilon_dark/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "arc_dark": {
+      "n0100": {
+        "internal": "themes/arc_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/arc_dark/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/arc_dark/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/arc_dark/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/arc_dark/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/arc_dark/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/arc_dark/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/arc_dark/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/arc_dark/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/arc_dark/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/arc_dark/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/arc_dark/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/arc_dark/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_shrek": {
+      "n0100": {
+        "internal": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/omega_shrek/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_shrek/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_shrek/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_shrek/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_shrek/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "miami_vice": {
+      "n0100": {
+        "internal": "themes/miami_vice/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/miami_vice/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/miami_vice/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/miami_vice/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/miami_vice/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/miami_vice/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/miami_vice/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/miami_vice/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/miami_vice/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/miami_vice/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/miami_vice/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/miami_vice/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/miami_vice/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_trans": {
+      "n0100": {
+        "internal": "themes/omega_trans/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/omega_trans/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/omega_trans/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/omega_trans/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/omega_trans/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/omega_trans/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/omega_trans/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/omega_trans/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/omega_trans/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_trans/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_trans/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_trans/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_trans/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_kawaii": {
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_kawaii/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_kawaii/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_kawaii/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_kawaii/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_dracula": {
+      "n0100": {
+        "internal": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/omega_dracula/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_dracula/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_dracula/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_dracula/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_dracula/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "omega_freenumworks": {
+      "n0100": {
+        "internal": "themes/omega_freenumworks/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/omega_freenumworks/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "nl": "themes/omega_freenumworks/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "de": "themes/omega_freenumworks/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/omega_freenumworks/n0100/firmware/epsilon.onboarding.es.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/omega_freenumworks/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_freenumworks/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/omega_freenumworks/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/omega_freenumworks/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    },
+    "catppuccin_mocha": {
+      "n0100": {
+        "internal": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.en.internal.bin",
+        "languages": {
+          "en": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.en.internal.bin",
+          "fr": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.fr.internal.bin",
+          "nl": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.nl.internal.bin",
+          "pt": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.pt.internal.bin",
+          "it": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.it.internal.bin",
+          "de": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.de.internal.bin",
+          "es": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.es.internal.bin",
+          "hu": "themes/catppuccin_mocha/n0100/firmware/epsilon.onboarding.hu.internal.bin"
+        }
+      },
+      "n0110": {
+        "bootloader": "n0110/bootloader/bootloader.bin",
+        "slotA": "themes/catppuccin_mocha/n0110/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/catppuccin_mocha/n0110/slots/epsilon.onboarding.B.bin"
+      },
+      "n0115": {
+        "bootloader": "n0115/bootloader/bootloader.bin",
+        "slotA": "themes/catppuccin_mocha/n0115/slots/epsilon.onboarding.A.bin",
+        "slotB": "themes/catppuccin_mocha/n0115/slots/epsilon.onboarding.B.bin"
+      }
+    }
+  }
+}
